@@ -21,9 +21,9 @@ $ pip3 install wheel setuptools
 from setuptools import setup
 
 setup(
-    name='abtest',
+    name='example_pkg',
     version='1.0',
-    packages=['.abtest'],
+    packages=['.example_pkg'],
 )
 ```
 
@@ -44,9 +44,9 @@ if os.path.isfile(REQUIREMENTS):
 with open('VERSION', 'r') as f:
     v = f.read()
     setup(
-        name='abtest',
+        name='example_pkg',
         version=v.strip(),
-        packages=['abtest', 'data', 'model', 'utils'], # 指定 package
+        packages=['example_pkg', 'data', 'model', 'utils'], # 指定 package
         install_requires=requires # 指定依赖基本版本
     )
 ```

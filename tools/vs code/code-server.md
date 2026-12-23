@@ -23,9 +23,9 @@ curl -fsSL https://code-server.dev/install.sh | sh
 配置文件示例。
 
 ```yaml
-bind-addr: 0.0.0.0:9025
+bind-addr: 127.0.0.1:9025
 auth: password
-password: 67da2351225608a4384150e8
+password: <YOUR_PASSWORD>
 cert: false # 如果使用 https, cert 改为 true
 ```
 

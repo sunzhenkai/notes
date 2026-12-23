@@ -57,16 +57,16 @@ su - $USER
 # k8s01-1 主节点
 $ mk add-node
 From the node you wish to join to this cluster, run the following:
-microk8s join 192.168.9.103:25000/5b502d061dd31ec58d1f6ddf96e10c56/be841c6899a7
+microk8s join <MASTER_IP>:25000/<JOIN_TOKEN>
 
 Use the '--worker' flag to join a node as a worker not running the control plane, eg:
-microk8s join 10.1.0.78:25000/5b502d061dd31ec58d1f6ddf96e10c56/be841c6899a7 --worker
+microk8s join <MASTER_IP>:25000/<JOIN_TOKEN> --worker
 
 If the node you are adding is not reachable through the default interface you can use one of the following:
-microk8s join 10.1.0.78:25000/5b502d061dd31ec58d1f6ddf96e10c56/be841c6899a7
+microk8s join <MASTER_IP>:25000/<JOIN_TOKEN>
 
 # k8s01-2 worker 节点
-microk8s join 10.1.0.78:25000/5b502d061dd31ec58d1f6ddf96e10c56/be841c6899a7 --worker
+microk8s join <MASTER_IP>:25000/<JOIN_TOKEN> --worker
 
 # 对 k8s01-3, 重复上述操作
 ```

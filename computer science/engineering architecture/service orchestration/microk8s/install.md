@@ -131,17 +131,17 @@ docker tag registry.aliyuncs.com/google_containers/metrics-server:v0.5.2 registr
 # master 节点运行
 $ microk8s add-node
 From the node you wish to join to this cluster, run the following:
-microk8s join 192.168.1.230:25000/92b2db237428470dc4fcfc4ebbd9dc81/2c0cb3284b05
+microk8s join <MASTER_IP>:25000/<JOIN_TOKEN>
 
 Use the '--worker' flag to join a node as a worker not running the control plane, eg:
-microk8s join 192.168.1.230:25000/92b2db237428470dc4fcfc4ebbd9dc81/2c0cb3284b05 --worker
+microk8s join <MASTER_IP>:25000/<JOIN_TOKEN> --worker
 
 If the node you are adding is not reachable through the default interface you can use one of the following:
-microk8s join 192.168.1.230:25000/92b2db237428470dc4fcfc4ebbd9dc81/2c0cb3284b05
-microk8s join 10.23.209.1:25000/92b2db237428470dc4fcfc4ebbd9dc81/2c0cb3284b05
-microk8s join 172.17.0.1:25000/92b2db237428470dc4fcfc4ebbd9dc81/2c0cb3284b05
+microk8s join <MASTER_IP>:25000/<JOIN_TOKEN>
+microk8s join <MASTER_IP>:25000/<JOIN_TOKEN>
+microk8s join <MASTER_IP>:25000/<JOIN_TOKEN>
 
 # slave 节点运行
-$ microk8s join 172.17.0.1:25000/92b2db237428470dc4fcfc4ebbd9dc81/2c0cb3284b05
+$ microk8s join <MASTER_IP>:25000/<JOIN_TOKEN>
 ```
 

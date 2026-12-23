@@ -421,11 +421,11 @@ ssh -i /path/to/secret-key-file user@host "command"
 **示例**
 
 ```shell
-# 从 172.31.0.1 同步 consul 数据到本机
-C="/usr/local/consul/consul kv export abtest-platform > /tmp/abtest-consul-data.json"
-ssh mobdev@172.31.0.1 "$C"
-scp mobdev@172.31.0.1:/tmp/abtest-consul-data.json /tmp/
-/home/ubuntu/app/consul/consul kv import @/tmp/abtest-consul-data.json
+# 从 192.0.2.1 同步 consul 数据到本机
+C="/usr/local/consul/consul kv export my-service > /tmp/consul-data.json"
+ssh user@192.0.2.1 "$C"
+scp user@192.0.2.1:/tmp/consul-data.json /tmp/
+/home/ubuntu/app/consul/consul kv import @/tmp/consul-data.json
 ```
 
 ## 免密登录

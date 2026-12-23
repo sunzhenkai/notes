@@ -116,7 +116,7 @@ bind-address = 0.0.0.0
 ## 命令行远程登录mysql服务器
 
 ```shell
-mysql -u root -p -h 10.154.0.43 -P 3306
+mysql -u root -p -h 192.0.2.1 -P 3306
 ```
 
 **设置**
